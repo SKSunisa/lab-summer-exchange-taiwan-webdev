@@ -1,4 +1,4 @@
-"# AUlife - Summer Program in Asia University
+"# AULIFE - SUMMER PROGRAM IN ASIA UNIVERSITY
 
 A website documenting the summer exchange program experience at Asia University, Taiwan.
 
