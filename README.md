@@ -1,17 +1,17 @@
 "# AUlife - Summer Program in Asia University
 
-เว็บไซต์บันทึกประสบการณ์โปรแกรมแลกเปลี่ยนภาคฤดูร้อนที่ Asia University ประเทศไต้หวัน
+A website documenting the summer exchange program experience at Asia University, Taiwan.
 
-## เกี่ยวกับโปรเจค
+## About This Project
 
-โปรเจคนี้จัดทำขึ้นเพื่อบันทึกและแบ่งปันประสบการณ์การเรียนและการใช้ชีวิตในโปรแกรมแลกเปลี่ยนที่มหาวิทยาลัยเอเชีย ไต้หวัน ประกอบด้วยข้อมูลเกี่ยวกับมหาวิทยาลัย สถานที่ท่องเที่ยว อาหารและเครื่องดื่ม รวมถึงความทรงจำต่างๆ ในการแลกเปลี่ยน
+This website was created to document and share our experience during the summer exchange program at Asia University, Taichung, Taiwan. It includes information about university life, travel destinations, food and beverages, as well as memorable moments from the exchange program.
 
-## เทคโนโลยีที่ใช้
+## Technologies Used
 
 - HTML, CSS, JavaScript
 - Responsive Design
 
-## ลิงค์เว็บไซต์
+## Live Website
 
 🔗 **[https://sksunisa.github.io/taiwan-webdev-lab-summer-exchange/](https://sksunisa.github.io/taiwan-webdev-lab-summer-exchange/)**
 
