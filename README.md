@@ -1,4 +1,4 @@
-"# AULIFE - SUMMER PROGRAM IN ASIA UNIVERSITY
+## AULIFE - SUMMER PROGRAM IN ASIA UNIVERSITY
 
 A website documenting the summer exchange program experience at Asia University, Taiwan.
 
@@ -17,4 +17,4 @@ This website was created to document and share our experience during the summer 
 
 ---
 
-Created by exchange students during Summer Program 2024 at Asia University, Taiwan." 
+Created by exchange students during Summer Program 2024 at Asia University, Taiwan
