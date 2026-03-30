@@ -13,7 +13,7 @@ This website was created to document and share our experience during the summer 
 
 ## Live Website
 
-🔗 **[https://sksunisa.github.io/taiwan-webdev-lab-summer-exchange/](https://sksunisa.github.io/taiwan-webdev-lab-summer-exchange/)**
+🔗 **[https://sksunisa.github.io/lab-summer-exchange-taiwan-webdev/](https://sksunisa.github.io/lab-summer-exchange-taiwan-webdev/)**
 
 ---
 
